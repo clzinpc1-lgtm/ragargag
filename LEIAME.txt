@@ -1,0 +1,13 @@
+COMO GERAR O APK (sem Android Studio)
+
+1. Crie uma conta no github.com (grátis) e um repositório novo.
+2. Envie TODO o conteúdo desta pasta para o repositório
+   (inclusive a pasta oculta .github).
+3. Abra a aba "Actions" do repositório. O build "Build APK" roda sozinho
+   (leva uns 3 a 5 minutos). Se não rodar, clique em "Run workflow".
+4. Quando terminar, abra a execução e baixe o arquivo
+   "dds-para-ast-apk" na seção Artifacts. Dentro do .zip está o app-debug.apk.
+5. Copie o APK para o celular e instale (permita "instalar apps de fontes
+   desconhecidas"). Os arquivos convertidos são salvos na pasta Downloads.
+
+Com Android Studio: abra esta pasta e use Build > Build APK(s).
